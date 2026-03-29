@@ -1,0 +1,14 @@
+[project]
+name = "claude-does-not-need-rlm"
+version = "0.1.0"
+description = "Claude's native tools beat custom RLM orchestration on BrowseComp-Plus"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+dependencies = [
+    "claude-agent-sdk",
+    "datasets",
+]
+
+[project.urls]
+Repository = "https://github.com/akegaviar/claude-does-not-need-rlm"
